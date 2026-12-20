@@ -1,114 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="352" viewBox="0 0 1000 352" role="img" aria-labelledby="title desc">
-<title id="title">Syauqi · Qee110</title>
-<desc id="desc">Public contributions by weekday, 21 Dec 2025 – 20 Dec 2026. Mon 4, Tue 23, Wed 12, Thu 14, Fri 15, Sat 15, Sun 15.</desc>
-<defs>
-  <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0a1826"/><stop offset="1" stop-color="#103336"/></linearGradient>
-  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.5" fill="#9debc9" opacity=".26"/></pattern>
-  <g id="tile">
-    <rect width="21" height="21" rx="4"/>
-    <path d="M4 4H17" stroke="white" opacity=".42" stroke-width="2"/>
-    <path d="M3 17H18" stroke="#001421" opacity=".23" stroke-width="3"/>
-  </g>
-</defs>
-<style>
-  .first {transform: translateY(48px)}
-  .second {transform: translateY(24px)}
-  .third {transform: translateY(0)}
-  @media (prefers-reduced-motion: no-preference) {
-    .first, .second, .third {animation: drop 6s steps(4,end) infinite}
-    .second {animation-delay: -2s}
-    .third {animation-delay: -4s}
-  }
-  @keyframes drop {
-    0%, 10% {transform: translateY(0); opacity: 1}
-    78%, 92% {transform: translateY(96px); opacity: 1}
-    100% {transform: translateY(96px); opacity: 0}
-  }
-</style>
-<rect width="1000" height="352" rx="22" fill="url(#bg)"/>
-<g transform="translate(598 14)">
-  <rect width="360" height="192" fill="url(#dots)"/>
-  <use href="#tile" x="312" y="96" fill="#ffc279"/>
-<use href="#tile" x="336" y="96" fill="#ffc279"/>
-<use href="#tile" x="0" y="120" fill="#a3ed80"/>
-<use href="#tile" x="24" y="120" fill="#a3ed80"/>
-<use href="#tile" x="216" y="120" fill="#a89cff"/>
-<use href="#tile" x="312" y="120" fill="#ffc279"/>
-<use href="#tile" x="336" y="120" fill="#ffc279"/>
-<use href="#tile" x="24" y="144" fill="#a3ed80"/>
-<use href="#tile" x="48" y="144" fill="#a3ed80"/>
-<use href="#tile" x="96" y="144" fill="#5adad1"/>
-<use href="#tile" x="120" y="144" fill="#5adad1"/>
-<use href="#tile" x="216" y="144" fill="#a89cff"/>
-<use href="#tile" x="240" y="144" fill="#a89cff"/>
-<use href="#tile" x="288" y="144" fill="#36757c"/>
-<use href="#tile" x="312" y="144" fill="#36757c"/>
-<use href="#tile" x="336" y="144" fill="#36757c"/>
-<use href="#tile" x="0" y="168" fill="#36757c"/>
-<use href="#tile" x="24" y="168" fill="#36757c"/>
-<use href="#tile" x="48" y="168" fill="#36757c"/>
-<use href="#tile" x="72" y="168" fill="#5adad1"/>
-<use href="#tile" x="96" y="168" fill="#5adad1"/>
-<use href="#tile" x="120" y="168" fill="#5adad1"/>
-<use href="#tile" x="168" y="168" fill="#36757c"/>
-<use href="#tile" x="192" y="168" fill="#36757c"/>
-<use href="#tile" x="216" y="168" fill="#36757c"/>
-<use href="#tile" x="240" y="168" fill="#a89cff"/>
-<use href="#tile" x="288" y="168" fill="#36757c"/>
-<use href="#tile" x="312" y="168" fill="#36757c"/>
-<use href="#tile" x="336" y="168" fill="#36757c"/>
-<g class="first" fill="#ffc279">
-<use href="#tile" x="48" y="0"/>
-<use href="#tile" x="72" y="0"/>
-<use href="#tile" x="72" y="24"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="314" viewBox="0 0 1000 314">
+<title>Public GitHub activity · 21 Dec 2025 – 20 Dec 2026</title>
+<desc>99 contributions, 4 days in the longest streak. Weekly totals from oldest to newest: [0, 0, 0, 0, 0, 0, 0, 15, 19, 0, 23, 8].</desc>
+<rect width="1000" height="314" rx="18" fill="#080e1a"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#dff8ff">
+<text x="30" y="39" font-size="22" font-weight="bold">Public contributions</text>
+<text x="970" y="38" text-anchor="end" font-size="18" fill="#b4cde3">21 Dec 2025 – 20 Dec 2026</text>
+<g transform="translate(30 62)" text-anchor="middle">
+  <rect width="174" height="128" rx="10" fill="#0c1929" stroke="#24506a"/>
+  <text x="87" y="65" font-size="44" font-weight="bold" fill="#79f5df">99</text>
+  <text x="87" y="101" font-size="18">Contributions</text>
 </g>
-<g class="second" fill="#5adad1">
-<use href="#tile" x="144" y="0"/>
-<use href="#tile" x="144" y="24"/>
-<use href="#tile" x="144" y="48"/>
-<use href="#tile" x="120" y="24"/>
-<use href="#tile" x="168" y="24"/>
+<g transform="translate(215 62)" text-anchor="middle">
+  <rect width="174" height="128" rx="10" fill="#0c1929" stroke="#24506a"/>
+  <text x="87" y="65" font-size="44" font-weight="bold" fill="#79f5df">22</text>
+  <text x="87" y="101" font-size="18">Active days</text>
 </g>
-<g class="third" fill="#a89cff">
-<use href="#tile" x="264" y="0"/>
-<use href="#tile" x="288" y="0"/>
-<use href="#tile" x="288" y="24"/>
+<g transform="translate(400 62)" text-anchor="middle">
+  <rect width="174" height="128" rx="10" fill="#0c1929" stroke="#24506a"/>
+  <text x="87" y="65" font-size="44" font-weight="bold" fill="#79f5df">4</text>
+  <text x="87" y="101" font-size="18">Best streak (days)</text>
 </g>
+<rect x="585" y="62" width="385" height="128" rx="10" fill="#0c1929" stroke="#24506a"/>
+<text x="607" y="93" font-size="18">Last 12 weeks</text>
+<rect x="607" y="168" width="21" height="3" rx="3" fill="#29445a"><title>0 contributions</title></rect>
+<rect x="636" y="168" width="21" height="3" rx="3" fill="#29445a"><title>0 contributions</title></rect>
+<rect x="665" y="168" width="21" height="3" rx="3" fill="#29445a"><title>0 contributions</title></rect>
+<rect x="694" y="168" width="21" height="3" rx="3" fill="#29445a"><title>0 contributions</title></rect>
+<rect x="723" y="168" width="21" height="3" rx="3" fill="#29445a"><title>0 contributions</title></rect>
+<rect x="752" y="168" width="21" height="3" rx="3" fill="#29445a"><title>0 contributions</title></rect>
+<rect x="781" y="168" width="21" height="3" rx="3" fill="#29445a"><title>0 contributions</title></rect>
+<rect x="810" y="129" width="21" height="42" rx="3" fill="#52e6dc"><title>15 contributions</title></rect>
+<rect x="839" y="118" width="21" height="53" rx="3" fill="#52e6dc"><title>19 contributions</title></rect>
+<rect x="868" y="168" width="21" height="3" rx="3" fill="#29445a"><title>0 contributions</title></rect>
+<rect x="897" y="107" width="21" height="64" rx="3" fill="#52e6dc"><title>23 contributions</title></rect>
+<rect x="926" y="149" width="21" height="22" rx="3" fill="#52e6dc"><title>8 contributions</title></rect>
+<g transform="translate(30 214)" fill="#ffffff">
+  <rect width="124" height="70" rx="9" fill="#235872"/>
+  <text x="12" y="42" font-size="18">Mon</text>
+  <text x="112" y="44" text-anchor="end" font-size="25" font-weight="bold">4</text>
 </g>
-<g font-family="Segoe UI,Arial,sans-serif">
-  <text x="44" y="48" font-family="monospace" font-size="19" fill="#a6f499">@Qee110</text>
-  <text x="40" y="124" font-weight="700" font-size="78" letter-spacing="-3" fill="#f4fff9">Syauqi</text>
-  <text x="44" y="170" font-size="25" fill="#c1d9df">Web development &amp; interactive simulations</text>
-  <text x="44" y="242" font-size="19" font-weight="600" fill="#edfff8">Public contributions by weekday</text>
-  <text x="956" y="242" font-size="17" text-anchor="end" fill="#b8d4d5">21 Dec 2025 – 20 Dec 2026</text>
-  <g transform="translate(44 260)" fill="#ffffff">
-  <rect width="125" height="60" rx="9" fill="#287273"/>
-  <text x="14" y="37" font-size="18">Mon</text>
-  <text x="112" y="39" text-anchor="end" font-size="24" font-weight="bold">4</text>
-</g><g transform="translate(175 260)" fill="#09232c">
-  <rect width="125" height="60" rx="9" fill="#bafa83"/>
-  <text x="14" y="37" font-size="18">Tue</text>
-  <text x="112" y="39" text-anchor="end" font-size="24" font-weight="bold">23</text>
-</g><g transform="translate(306 260)" fill="#09232c">
-  <rect width="125" height="60" rx="9" fill="#4cc4b3"/>
-  <text x="14" y="37" font-size="18">Wed</text>
-  <text x="112" y="39" text-anchor="end" font-size="24" font-weight="bold">12</text>
-</g><g transform="translate(437 260)" fill="#09232c">
-  <rect width="125" height="60" rx="9" fill="#4cc4b3"/>
-  <text x="14" y="37" font-size="18">Thu</text>
-  <text x="112" y="39" text-anchor="end" font-size="24" font-weight="bold">14</text>
-</g><g transform="translate(568 260)" fill="#09232c">
-  <rect width="125" height="60" rx="9" fill="#73e1ab"/>
-  <text x="14" y="37" font-size="18">Fri</text>
-  <text x="112" y="39" text-anchor="end" font-size="24" font-weight="bold">15</text>
-</g><g transform="translate(699 260)" fill="#09232c">
-  <rect width="125" height="60" rx="9" fill="#73e1ab"/>
-  <text x="14" y="37" font-size="18">Sat</text>
-  <text x="112" y="39" text-anchor="end" font-size="24" font-weight="bold">15</text>
-</g><g transform="translate(830 260)" fill="#09232c">
-  <rect width="125" height="60" rx="9" fill="#73e1ab"/>
-  <text x="14" y="37" font-size="18">Sun</text>
-  <text x="112" y="39" text-anchor="end" font-size="24" font-weight="bold">15</text>
+<g transform="translate(166 214)" fill="#09232c">
+  <rect width="124" height="70" rx="9" fill="#9fffe1"/>
+  <text x="12" y="42" font-size="18">Tue</text>
+  <text x="112" y="44" text-anchor="end" font-size="25" font-weight="bold">23</text>
 </g>
+<g transform="translate(302 214)" fill="#ffffff">
+  <rect width="124" height="70" rx="9" fill="#206e84"/>
+  <text x="12" y="42" font-size="18">Wed</text>
+  <text x="112" y="44" text-anchor="end" font-size="25" font-weight="bold">12</text>
 </g>
-</svg>
+<g transform="translate(438 214)" fill="#ffffff">
+  <rect width="124" height="70" rx="9" fill="#206e84"/>
+  <text x="12" y="42" font-size="18">Thu</text>
+  <text x="112" y="44" text-anchor="end" font-size="25" font-weight="bold">14</text>
+</g>
+<g transform="translate(574 214)" fill="#09232c">
+  <rect width="124" height="70" rx="9" fill="#4ddace"/>
+  <text x="12" y="42" font-size="18">Fri</text>
+  <text x="112" y="44" text-anchor="end" font-size="25" font-weight="bold">15</text>
+</g>
+<g transform="translate(710 214)" fill="#09232c">
+  <rect width="124" height="70" rx="9" fill="#4ddace"/>
+  <text x="12" y="42" font-size="18">Sat</text>
+  <text x="112" y="44" text-anchor="end" font-size="25" font-weight="bold">15</text>
+</g>
+<g transform="translate(846 214)" fill="#09232c">
+  <rect width="124" height="70" rx="9" fill="#4ddace"/>
+  <text x="12" y="42" font-size="18">Sun</text>
+  <text x="112" y="44" text-anchor="end" font-size="25" font-weight="bold">16</text>
+</g>
+</g></svg>
