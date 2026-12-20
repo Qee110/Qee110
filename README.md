@@ -1,4 +1,4 @@
-![Syauqi · @Qee110 · Public contributions by weekday from 21 Dec 2025 to 20 Dec 2026. Mon 4, Tue 23, Wed 12, Thu 14, Fri 15, Sat 15, Sun 13.](./syauqi.svg)
+![Syauqi · @Qee110 · Falling blocks and a daily heatmap of public contributions by weekday](https://raw.githubusercontent.com/Qee110/Qee110/profile-art/syauqi.svg)
 
 I’m **Syauqi**. I build browser simulations that let you change one input at a time and see when a different choice comes out ahead.
 
