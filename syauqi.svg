@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="352" viewBox="0 0 1000 352" role="img" aria-labelledby="title desc">
+<title id="title">Syauqi · Qee110</title>
+<desc id="desc">Public contributions by weekday, 21 December 2025 to 20 December 2026. Monday 4, Tuesday 23, Wednesday 12, Thursday 14, Friday 15, Saturday 15, Sunday 13.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="0.4"><stop stop-color="#0a1826"/><stop offset="1" stop-color="#103336"/></linearGradient>
+  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#9debc9" opacity=".14"/></pattern>
+</defs>
+<rect width="1000" height="352" rx="22" fill="url(#bg)"/>
+<rect x="540" width="460" height="198" fill="url(#grid)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+  <text x="44" y="48" font-family="monospace" font-size="19" fill="#a6f499">@Qee110</text>
+  <text x="40" y="124" font-weight="700" font-size="78" letter-spacing="-3" fill="#f4fff9">Syauqi</text>
+  <text x="44" y="170" font-size="25" fill="#c1d9df">Web development &amp; interactive simulations</text>
+  <g transform="translate(801 87)">
+    <path fill="#19414a" d="M-27 0L0 13.5v8l-27 -13.5Z"/>
+    <path fill="#12323e" d="M27 0L0 13.5v8l27 -13.5Z"/>
+    <path fill="#276066" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(831 96)">
+    <path fill="#19414a" d="M-27 0L0 13.5v14l-27 -13.5Z"/>
+    <path fill="#12323e" d="M27 0L0 13.5v14l27 -13.5Z"/>
+    <path fill="#276066" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(861 98)">
+    <path fill="#238c85" d="M-27 0L0 13.5v27l-27 -13.5Z"/>
+    <path fill="#196361" d="M27 0L0 13.5v27l27 -13.5Z"/>
+    <path fill="#54dabb" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(891 102)">
+    <path fill="#238c85" d="M-27 0L0 13.5v38l-27 -13.5Z"/>
+    <path fill="#196361" d="M27 0L0 13.5v38l27 -13.5Z"/>
+    <path fill="#54dabb" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(921 142)">
+    <path fill="#19414a" d="M-27 0L0 13.5v13l-27 -13.5Z"/>
+    <path fill="#12323e" d="M27 0L0 13.5v13l27 -13.5Z"/>
+    <path fill="#276066" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(771 98)">
+    <path fill="#19414a" d="M-27 0L0 13.5v12l-27 -13.5Z"/>
+    <path fill="#12323e" d="M27 0L0 13.5v12l27 -13.5Z"/>
+    <path fill="#276066" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(801 100)">
+    <path fill="#238c85" d="M-27 0L0 13.5v25l-27 -13.5Z"/>
+    <path fill="#196361" d="M27 0L0 13.5v25l27 -13.5Z"/>
+    <path fill="#54dabb" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(831 85)">
+    <path fill="#4bb882" d="M-27 0L0 13.5v55l-27 -13.5Z"/>
+    <path fill="#238277" d="M27 0L0 13.5v55l27 -13.5Z"/>
+    <path fill="#c0fd87" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(861 120)">
+    <path fill="#238c85" d="M-27 0L0 13.5v35l-27 -13.5Z"/>
+    <path fill="#196361" d="M27 0L0 13.5v35l27 -13.5Z"/>
+    <path fill="#54dabb" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(891 154)">
+    <path fill="#19414a" d="M-27 0L0 13.5v16l-27 -13.5Z"/>
+    <path fill="#12323e" d="M27 0L0 13.5v16l27 -13.5Z"/>
+    <path fill="#276066" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(741 103)">
+    <path fill="#238c85" d="M-27 0L0 13.5v22l-27 -13.5Z"/>
+    <path fill="#196361" d="M27 0L0 13.5v22l27 -13.5Z"/>
+    <path fill="#54dabb" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(771 92)">
+    <path fill="#4bb882" d="M-27 0L0 13.5v48l-27 -13.5Z"/>
+    <path fill="#238277" d="M27 0L0 13.5v48l27 -13.5Z"/>
+    <path fill="#c0fd87" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(801 61)">
+    <path fill="#4bb882" d="M-27 0L0 13.5v94l-27 -13.5Z"/>
+    <path fill="#238277" d="M27 0L0 13.5v94l27 -13.5Z"/>
+    <path fill="#c0fd87" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(831 123)">
+    <path fill="#4bb882" d="M-27 0L0 13.5v47l-27 -13.5Z"/>
+    <path fill="#238277" d="M27 0L0 13.5v47l27 -13.5Z"/>
+    <path fill="#c0fd87" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(861 161)">
+    <path fill="#238c85" d="M-27 0L0 13.5v24l-27 -13.5Z"/>
+    <path fill="#196361" d="M27 0L0 13.5v24l27 -13.5Z"/>
+    <path fill="#54dabb" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(711 128)">
+    <path fill="#19414a" d="M-27 0L0 13.5v12l-27 -13.5Z"/>
+    <path fill="#12323e" d="M27 0L0 13.5v12l27 -13.5Z"/>
+    <path fill="#276066" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(741 127)">
+    <path fill="#238c85" d="M-27 0L0 13.5v28l-27 -13.5Z"/>
+    <path fill="#196361" d="M27 0L0 13.5v28l27 -13.5Z"/>
+    <path fill="#54dabb" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(771 124)">
+    <path fill="#4bb882" d="M-27 0L0 13.5v46l-27 -13.5Z"/>
+    <path fill="#238277" d="M27 0L0 13.5v46l27 -13.5Z"/>
+    <path fill="#c0fd87" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(801 162)">
+    <path fill="#238c85" d="M-27 0L0 13.5v23l-27 -13.5Z"/>
+    <path fill="#196361" d="M27 0L0 13.5v23l27 -13.5Z"/>
+    <path fill="#54dabb" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(831 192)">
+    <path fill="#19414a" d="M-27 0L0 13.5v8l-27 -13.5Z"/>
+    <path fill="#12323e" d="M27 0L0 13.5v8l27 -13.5Z"/>
+    <path fill="#276066" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(681 149)">
+    <path fill="#19414a" d="M-27 0L0 13.5v6l-27 -13.5Z"/>
+    <path fill="#12323e" d="M27 0L0 13.5v6l27 -13.5Z"/>
+    <path fill="#276066" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(711 158)">
+    <path fill="#19414a" d="M-27 0L0 13.5v12l-27 -13.5Z"/>
+    <path fill="#12323e" d="M27 0L0 13.5v12l27 -13.5Z"/>
+    <path fill="#276066" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(741 160)">
+    <path fill="#238c85" d="M-27 0L0 13.5v25l-27 -13.5Z"/>
+    <path fill="#196361" d="M27 0L0 13.5v25l27 -13.5Z"/>
+    <path fill="#54dabb" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(771 191)">
+    <path fill="#19414a" d="M-27 0L0 13.5v9l-27 -13.5Z"/>
+    <path fill="#12323e" d="M27 0L0 13.5v9l27 -13.5Z"/>
+    <path fill="#276066" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <g transform="translate(801 211)">
+    <path fill="#19414a" d="M-27 0L0 13.5v4l-27 -13.5Z"/>
+    <path fill="#12323e" d="M27 0L0 13.5v4l27 -13.5Z"/>
+    <path fill="#276066" d="M0 -13.5L27 0 0 13.5 -27 0Z"/>
+  </g>
+  <text x="44" y="240" font-size="19" font-weight="600" fill="#edfff8">Public contributions by weekday</text>
+  <text x="956" y="240" font-size="17" text-anchor="end" fill="#b8d4d5">21 Dec 2025 – 20 Dec 2026</text>
+  <g transform="translate(44 258)" fill="#efffff">
+    <rect width="125" height="60" rx="10" fill="#205158"/>
+    <text x="15" y="37" font-size="18">Mon</text>
+    <text x="108" y="39" text-anchor="end" font-size="25" font-weight="700">4</text>
+  </g>
+  <g transform="translate(175 258)" fill="#0a2227">
+    <rect width="125" height="60" rx="10" fill="#bafa83"/>
+    <text x="15" y="37" font-size="18">Tue</text>
+    <text x="108" y="39" text-anchor="end" font-size="25" font-weight="700">23</text>
+  </g>
+  <g transform="translate(306 258)" fill="#0a2227">
+    <rect width="125" height="60" rx="10" fill="#42c8ae"/>
+    <text x="15" y="37" font-size="18">Wed</text>
+    <text x="108" y="39" text-anchor="end" font-size="25" font-weight="700">12</text>
+  </g>
+  <g transform="translate(437 258)" fill="#0a2227">
+    <rect width="125" height="60" rx="10" fill="#64dca2"/>
+    <text x="15" y="37" font-size="18">Thu</text>
+    <text x="108" y="39" text-anchor="end" font-size="25" font-weight="700">14</text>
+  </g>
+  <g transform="translate(568 258)" fill="#0a2227">
+    <rect width="125" height="60" rx="10" fill="#7de59a"/>
+    <text x="15" y="37" font-size="18">Fri</text>
+    <text x="108" y="39" text-anchor="end" font-size="25" font-weight="700">15</text>
+  </g>
+  <g transform="translate(699 258)" fill="#0a2227">
+    <rect width="125" height="60" rx="10" fill="#7de59a"/>
+    <text x="15" y="37" font-size="18">Sat</text>
+    <text x="108" y="39" text-anchor="end" font-size="25" font-weight="700">15</text>
+  </g>
+  <g transform="translate(830 258)" fill="#0a2227">
+    <rect width="125" height="60" rx="10" fill="#53d2a9"/>
+    <text x="15" y="37" font-size="18">Sun</text>
+    <text x="108" y="39" text-anchor="end" font-size="25" font-weight="700">13</text>
+  </g>
+</g>
+</svg>
