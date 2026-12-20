@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moonshift · Syauqi</title>
+<link rel="icon" href="cat.svg">
+<link rel="stylesheet" href="style.css">
+<script src="game.js" defer></script>
+</head>
+<body>
+<main>
+  <header><a href="https://github.com/Qee110">← @Qee110</a><b>MOONSHIFT</b><button id="pause" disabled>Pause</button></header>
+  <section id="sky" aria-label="Five rooftop lanes">
+    <div class="hud">
+      <div>Score<strong id="score">0</strong></div>
+      <div>Time<strong id="time">45</strong></div>
+      <div>Lives<strong id="lives">♥♥♥</strong></div>
+    </div>
+    <div id="lanes"></div>
+    <img id="cat" src="cat.svg" alt="Pixel cat">
+    <div id="panel">
+      <div id="record">BEST · 0</div>
+      <h1>Moonshift</h1>
+      <p id="message">Catch the gold stars. Dodge the pink blocks.<br>Keep your streak for bigger scores.</p>
+      <button id="play">▶ Start round</button>
+    </div>
+  </section>
+  <footer><button id="left" aria-label="Move left">◀</button><span>Tap a lane or use ← →</span><button id="right" aria-label="Move right">▶</button></footer>
+</main>
+</body>
+</html>
