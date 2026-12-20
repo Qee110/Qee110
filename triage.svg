@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="220" viewBox="0 0 360 220">
+<title>Hospital triage</title>
+<rect x="1" y="1" width="358" height="218" rx="17" fill="#0c1727" stroke="#23516b" stroke-width="2"/>
+<g transform="translate(148 20)" fill="#73f5dd"><path d="M22 0h20v20h20v20H42v20H22V40H2V20h20Z"/>
+<path d="M2 30h19l6-10 9 20 5-10h21" fill="none" stroke="#0e3442" stroke-width="4"/></g>
+<g text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+<text x="180" y="119" font-size="26" font-weight="bold" fill="#f5faff">Hospital triage</text>
+<text x="180" y="149" font-size="19" fill="#bbccdd">Adjust capacity and wait times</text>
+<text x="180" y="193" font-family="Consolas,monospace" font-size="19" font-weight="bold" fill="#73f5dd">▶  RUN DEMO</text>
+</g></svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="220" viewBox="0 0 360 220">
+<title>Programme choice</title>
+<rect x="1" y="1" width="358" height="218" rx="17" fill="#0c1727" stroke="#23516b" stroke-width="2"/>
+<g transform="translate(148 20)" fill="#c0b2ff"><path d="M0 20 32 4 64 20 32 36ZM12 31l20 10 20-10v15l-20 10-20-10Z"/>
+<path d="M59 23h4v19h-4Z"/></g>
+<g text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+<text x="180" y="119" font-size="26" font-weight="bold" fill="#f5faff">Programme choice</text>
+<text x="180" y="149" font-size="19" fill="#bbccdd">Weigh interests, fees and careers</text>
+<text x="180" y="193" font-family="Consolas,monospace" font-size="19" font-weight="bold" fill="#c0b2ff">▶  RUN DEMO</text>
+</g></svg>

@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320">
+<title>Hi, I’m Syauqi · Qee110</title>
+<defs>
+  <radialGradient id="sky"><stop stop-color="#123145"/><stop offset="1" stop-color="#080e1a"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#193049" opacity=".55"/></pattern>
+  <g id="tile"><rect width="25" height="25" rx="4"/><path d="M4 5H21" stroke="#fff" stroke-opacity=".55" stroke-width="3"/><path d="M3 21H22" stroke="#050828" stroke-opacity=".26" stroke-width="4"/></g>
+  <path id="spark" d="M0 -8V8M-8 0H8" stroke="currentColor" stroke-width="3"/>
+</defs>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .heart {animation: float 2.5s steps(3) infinite alternate}
+  .star {animation: blink 2s infinite alternate}
+  .drop {animation: fall 7s steps(5,end) infinite}
+}
+@keyframes float {to {transform: translateY(-2px)}}
+@keyframes blink {to {opacity: .25}}
+@keyframes fall {0% {transform: translateY(-84px);opacity:0} 20% {opacity:1} 80%,94% {transform: translateY(56px);opacity:1} 100% {transform: translateY(56px);opacity:0}}
+</style>
+<rect width="1000" height="320" rx="18" fill="url(#sky)"/>
+<rect x="5" y="5" width="990" height="310" rx="15" fill="url(#grid)"/>
+
+<rect x="121" y="279" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="974" y="136" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="903" y="171" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="165" y="92" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="180" y="15" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="137" y="182" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="40" y="52" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="886" y="205" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="929" y="58" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="905" y="67" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="197" y="58" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="776" y="259" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="116" y="72" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="849" y="55" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="133" y="24" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="177" y="220" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="128" y="279" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="80" y="301" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="158" y="260" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="732" y="146" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="31" y="217" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="978" y="226" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="33" y="187" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="738" y="301" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="205" y="31" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="109" y="208" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="112" y="27" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="209" y="169" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="37" y="10" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="970" y="193" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="269" y="68" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="47" y="84" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="805" y="111" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="13" y="127" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="268" y="266" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="266" y="116" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="44" y="297" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="955" y="91" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="265" y="229" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="103" y="144" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="838" y="62" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="145" y="112" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="67" y="82" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="228" y="142" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="140" y="288" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="930" y="204" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<rect x="64" y="64" width="3" height="3" fill="#89dfff" opacity=".5"/>
+<use href="#spark" x="57" y="52" color="#9cf6ed" class="star"/>
+<use href="#spark" x="257" y="213" color="#9cf6ed" class="star"/>
+<use href="#spark" x="765" y="91" color="#9cf6ed" class="star"/>
+<use href="#spark" x="942" y="241" color="#9cf6ed" class="star"/>
+<use href="#spark" x="138" y="153" color="#9cf6ed" class="star"/>
+<use href="#spark" x="863" y="166" color="#9cf6ed" class="star"/>
+<use href="#spark" x="350" y="217" color="#9cf6ed" class="star"/>
+<use href="#spark" x="641" y="165" color="#9cf6ed" class="star"/>
+<g transform="translate(42 126)" fill="#4ddbdd">
+<g class="drop" style="animation-delay:0s">
+<use href="#tile" x="0" y="0"/>
+<use href="#tile" x="28" y="0"/>
+<use href="#tile" x="28" y="28"/>
+<use href="#tile" x="28" y="56"/>
+</g>
+</g>
+<g transform="translate(178 78)" fill="#bba0fe">
+<g class="drop" style="animation-delay:-3s">
+<use href="#tile" x="28" y="0"/>
+<use href="#tile" x="0" y="28"/>
+<use href="#tile" x="28" y="28"/>
+<use href="#tile" x="56" y="28"/>
+</g>
+</g>
+<g transform="translate(743 131)" fill="#ff98b2">
+<g class="drop" style="animation-delay:-4s">
+<use href="#tile" x="0" y="0"/>
+<use href="#tile" x="28" y="0"/>
+<use href="#tile" x="28" y="28"/>
+<use href="#tile" x="56" y="28"/>
+</g>
+</g>
+<g transform="translate(887 75)" fill="#78deeb">
+<g class="drop" style="animation-delay:-1s">
+<use href="#tile" x="0" y="0"/>
+<use href="#tile" x="28" y="0"/>
+<use href="#tile" x="0" y="28"/>
+<use href="#tile" x="28" y="28"/>
+</g>
+</g>
+<g transform="translate(100 258)" fill="#a79af8">
+<use href="#tile" x="28" y="0"/>
+<use href="#tile" x="0" y="28"/>
+<use href="#tile" x="28" y="28"/>
+<use href="#tile" x="56" y="28"/>
+</g>
+<g transform="translate(821 258)" fill="#5fdcc2">
+<use href="#tile" x="28" y="0"/>
+<use href="#tile" x="56" y="0"/>
+<use href="#tile" x="0" y="28"/>
+<use href="#tile" x="28" y="28"/>
+</g>
+<g text-anchor="middle" font-family="Consolas,monospace">
+<text x="500" y="44" fill="#67f4dc" font-size="20" letter-spacing="3">@Qee110</text>
+<text x="500" y="102" fill="#f4f9ff" font-family="Segoe UI,Arial,sans-serif" font-size="55" font-weight="bold">Hi, I’m Syauqi</text>
+<text x="500" y="140" fill="#b4cde3" font-size="21">Web development &amp; simulations</text>
+</g>
+<ellipse cx="500" cy="288" rx="103" ry="8" fill="#040d18"/>
+<g transform="translate(405 198) scale(5)" shape-rendering="crispEdges">
+<g class="heart"><path fill="#ff88ad" d="M16 -5h1v-1h2v1h1v-1h2v1h1v2h-1v1h-1v1h-1v1h-1v-1h-1v-1h-1v-1h-1Z"/></g>
+<path fill="#abd3ea" d="M26 14h6v-1h2v-3h-1V8h-1V6h1V5h2v1h1v2h1v5h-1v2h-2v1h-8Z"/>
+<path fill="#799fcb" d="M34 11h3v2h-3ZM33 8h3v2h-2V9h-1Z"/>
+<path fill="#e0f5ff" d="M3 14V9h1V2h1V1h1v1h1v1h1v1h1v1h6V4h1V3h1V2h1V1h1v1h1v5h6v1h2v1h1v1h1v2h1v4h-1v1H5v-1H3Z"/>
+<path fill="#a3c9e7" d="M3 13h1v1h2v1h11v-1h2v-1h1v-2h1v3h-1v1h8v-1h1v-3h1v1h1v4h-1v1H5v-1H3Z"/>
+<path fill="#758ebb" d="M10 5h1v2h-1ZM13 5h1v2h-1ZM22 7h2v3h-2ZM26 8h2v3h-2Z"/>
+<path fill="#ff9fb6" d="M5 4h1v1h1v1H5ZM18 4h1v2h-2V5h1ZM5 12h2v1H5ZM17 12h2v1h-2Z"/>
+<path stroke="#15233d" fill="none" stroke-width=".85" d="M6 10v1h3v-1m6 0v1h3v-1m-8 2v1h2v-1 1h2v-1"/>
+<path fill="#f6fcff" d="M6 16h4v2H5v-1h1ZM14 16h4v2h-5v-1h1Z"/>
+</g>
+</svg>

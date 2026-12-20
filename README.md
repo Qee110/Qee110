@@ -1,13 +1,35 @@
-![Syauqi · @Qee110 · Falling blocks and a daily heatmap of public contributions by weekday](https://raw.githubusercontent.com/Qee110/Qee110/profile-art/syauqi.svg)
+<p align="center">
+  <img src="./arcade.svg" width="100%" alt="Hi, I’m Syauqi (@Qee110). Web development and simulations. A sleeping pixel cat sits beneath a floating heart and falling blocks.">
+</p>
 
-I’m **Syauqi**. I build browser simulations that let you change one input at a time and see when a different choice comes out ahead.
+<p align="center">I build browser simulations that let you change one variable and see how the outcome shifts.</p>
 
-## Try a simulation
+<p align="center">
+  <a href="https://qee110.github.io/triage-simulation/"><img width="32%" src="./triage.svg" alt="Run Hospital Triage to adjust capacity and wait times"></a>
+  <a href="https://qee110.github.io/FoodTripModel/"><img width="32%" src="./kedah.svg" alt="Run Kedah Trip Planner to compare rides for your group"></a>
+  <a href="https://qee110.github.io/Program-Selection-Simulator/"><img width="32%" src="./study.svg" alt="Run Programme Choice to weigh interests, fees and career prospects"></a>
+</p>
 
-| Live demo | What to try | Code |
-| --- | --- | --- |
-| [Emergency department triage](https://qee110.github.io/triage-simulation/) | Reduce one unit’s capacity and watch how patient assignments and waiting times change. | [Source](https://github.com/Qee110/triage-simulation) |
-| [Kedah trip planner](https://qee110.github.io/FoodTripModel/) | Change the group size, then see when sharing the cost makes a different ride worthwhile. | [Source](https://github.com/Qee110/FoodTripModel) |
-| [Programme selection](https://qee110.github.io/Program-Selection-Simulator/) | Switch from career-focused to budget-conscious and see which programme comes out on top for Aiman. | [Source](https://github.com/Qee110/Program-Selection-Simulator) |
+<p align="center">
+  <strong>Source code</strong> &nbsp;·&nbsp;
+  <a href="https://github.com/Qee110/triage-simulation">Hospital triage</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Qee110/FoodTripModel">Kedah trip planner</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Qee110/Program-Selection-Simulator">Programme choice</a>
+</p>
 
-Built with **HTML**, **CSS** and **JavaScript**.
+<p align="center">
+  <a href="https://github.com/Qee110/Qee110/actions/workflows/profile.yml"><img width="100%" src="https://raw.githubusercontent.com/Qee110/Qee110/profile-art/syauqi.svg" alt="Daily public GitHub stats, active days, longest streak, weekly activity and weekday heatmap"></a>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,githubactions&amp;theme=dark" height="42" alt="HTML, CSS, JavaScript, Python, Git and GitHub Actions">
+</p>
+
+<details>
+<summary>How these simulations work</summary>
+
+- **Hospital triage** assigns patients to treatment units. Lower one unit’s capacity and compare the new waiting times.
+- **Kedah trip planner** compares transport options for a group. Try the same journey with more passengers to see how sharing costs affects the recommendation.
+- **Programme choice** ranks study options using six factors. Switch between the career and budget presets to see which programme ranks first for Aiman.
+
+</details>

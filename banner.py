@@ -15,98 +15,66 @@ def calendar_counts(html):
         days[date.fromisoformat(stamp)] = 0 if value == "No" else int(value)
     if len(days) < 365 or max(days) - min(days) != timedelta(days=len(days) - 1):
         raise ValueError("Incomplete calendar. Keeping the previous banner.")
+    return days
+
+
+def render(days):
+    start, end = min(days), max(days)
+    period = f"{start:%d %b %Y} – {end:%d %b %Y}"
     totals = [0] * 7
-    for day, count in days.items():
-        totals[day.weekday()] += count
-    return totals, f"{min(days):%d %b %Y} – {max(days):%d %b %Y}"
+    longest = streak = 0
+    for day in sorted(days):
+        totals[day.weekday()] += days[day]
+        streak = streak + 1 if days[day] else 0
+        longest = max(longest, streak)
 
+    weeks = []
+    for offset in reversed(range(12)):
+        last = end - timedelta(weeks=offset)
+        weeks.append(sum(days[last - timedelta(days=i)] for i in range(7)))
 
-def blocks():
-    # Each character marks one tile on a 24 px grid.
-    palette = dict(a="#a3ed80", b="#5adad1", c="#a89cff", d="#ffc279", e="#36757c")
-    rows = [
-        "             dd",
-        "aa       c   dd",
-        " aa bb   cc eee",
-        "eeebbb eeec eee",
-    ]
-    parts = []
-    for y, row in enumerate(rows):
-        for x, key in enumerate(row):
-            if key != " ":
-                parts.append(f'<use href="#tile" x="{x*24}" y="{y*24+96}" fill="{palette[key]}"/>')
-    for x, color, shape, motion in [
-        (2, "d", [(0,0),(1,0),(1,1)], "first"),
-        (6, "b", [(0,0),(0,1),(0,2),(-1,1),(1,1)], "second"),
-        (11, "c", [(0,0),(1,0),(1,1)], "third"),
-    ]:
-        parts.append(f'<g class="{motion}" fill="{palette[color]}">')
-        for dx, dy in shape:
-            parts.append(f'<use href="#tile" x="{(x+dx)*24}" y="{dy*24}"/>')
-        parts.append("</g>")
-    return "\n".join(parts)
-
-
-def render(totals, period):
-    colors = ["#214857", "#287273", "#4cc4b3", "#73e1ab", "#bafa83"]
     labels = "Mon Tue Wed Thu Fri Sat Sun".split()
-    summary = ", ".join(f"{day} {count}" for day, count in zip(labels, totals))
-    tiles = []
+    colors = ["#1b334a", "#235872", "#206e84", "#4ddace", "#9fffe1"]
+    svg = [f"""<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="314" viewBox="0 0 1000 314">
+<title>Public GitHub activity · {period}</title>
+<desc>{sum(days.values())} contributions, {longest} days in the longest streak. Weekly totals from oldest to newest: {weeks}.</desc>
+<rect width="1000" height="314" rx="18" fill="#080e1a"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#dff8ff">
+<text x="30" y="39" font-size="22" font-weight="bold">Public contributions</text>
+<text x="970" y="38" text-anchor="end" font-size="18" fill="#b4cde3">{period}</text>"""]
+
+    stats = [(sum(days.values()), "Contributions"), (sum(n > 0 for n in days.values()), "Active days"),
+             (longest, "Best streak (days)")]
+    for index, (value, label) in enumerate(stats):
+        x = 30 + index * 185
+        svg.append(f"""<g transform="translate({x} 62)" text-anchor="middle">
+  <rect width="174" height="128" rx="10" fill="#0c1929" stroke="#24506a"/>
+  <text x="87" y="65" font-size="44" font-weight="bold" fill="#79f5df">{value}</text>
+  <text x="87" y="101" font-size="18">{label}</text>
+</g>""")
+
+    svg.append("""<rect x="585" y="62" width="385" height="128" rx="10" fill="#0c1929" stroke="#24506a"/>
+<text x="607" y="93" font-size="18">Last 12 weeks</text>""")
+    for index, count in enumerate(weeks):
+        height = max(3, round(64 * count / max(1, max(weeks))))
+        color = "#52e6dc" if count else "#29445a"
+        svg.append(f'<rect x="{607 + index * 29}" y="{171-height}" width="21" height="{height}" rx="3" fill="{color}"><title>{count} contributions</title></rect>')
+
     for index, count in enumerate(totals):
         level = round(4 * count / max(1, max(totals)))
-        ink = "#ffffff" if level < 2 else "#09232c"
-        tiles.append(f'''<g transform="translate({44+index*131} 260)" fill="{ink}">
-  <rect width="125" height="60" rx="9" fill="{colors[level]}"/>
-  <text x="14" y="37" font-size="18">{labels[index]}</text>
-  <text x="112" y="39" text-anchor="end" font-size="24" font-weight="bold">{count}</text>
-</g>''')
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="352" viewBox="0 0 1000 352" role="img" aria-labelledby="title desc">
-<title id="title">Syauqi · Qee110</title>
-<desc id="desc">Public contributions by weekday, {period}. {summary}.</desc>
-<defs>
-  <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0a1826"/><stop offset="1" stop-color="#103336"/></linearGradient>
-  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.5" fill="#9debc9" opacity=".26"/></pattern>
-  <g id="tile">
-    <rect width="21" height="21" rx="4"/>
-    <path d="M4 4H17" stroke="white" opacity=".42" stroke-width="2"/>
-    <path d="M3 17H18" stroke="#001421" opacity=".23" stroke-width="3"/>
-  </g>
-</defs>
-<style>
-  .first {{transform: translateY(48px)}}
-  .second {{transform: translateY(24px)}}
-  .third {{transform: translateY(0)}}
-  @media (prefers-reduced-motion: no-preference) {{
-    .first, .second, .third {{animation: drop 6s steps(4,end) infinite}}
-    .second {{animation-delay: -2s}}
-    .third {{animation-delay: -4s}}
-  }}
-  @keyframes drop {{
-    0%, 10% {{transform: translateY(0); opacity: 1}}
-    78%, 92% {{transform: translateY(96px); opacity: 1}}
-    100% {{transform: translateY(96px); opacity: 0}}
-  }}
-</style>
-<rect width="1000" height="352" rx="22" fill="url(#bg)"/>
-<g transform="translate(598 14)">
-  <rect width="360" height="192" fill="url(#dots)"/>
-  {blocks()}
-</g>
-<g font-family="Segoe UI,Arial,sans-serif">
-  <text x="44" y="48" font-family="monospace" font-size="19" fill="#a6f499">@Qee110</text>
-  <text x="40" y="124" font-weight="700" font-size="78" letter-spacing="-3" fill="#f4fff9">Syauqi</text>
-  <text x="44" y="170" font-size="25" fill="#c1d9df">Web development &amp; interactive simulations</text>
-  <text x="44" y="242" font-size="19" font-weight="600" fill="#edfff8">Public contributions by weekday</text>
-  <text x="956" y="242" font-size="17" text-anchor="end" fill="#b8d4d5">{period}</text>
-  {"".join(tiles)}
-</g>
-</svg>
-'''
+        ink = "#ffffff" if level < 3 else "#09232c"
+        svg.append(f"""<g transform="translate({30 + index * 136} 214)" fill="{ink}">
+  <rect width="124" height="70" rx="9" fill="{colors[level]}"/>
+  <text x="12" y="42" font-size="18">{labels[index]}</text>
+  <text x="112" y="44" text-anchor="end" font-size="25" font-weight="bold">{count}</text>
+</g>""")
+    svg.append("</g></svg>")
+    return "\n".join(svg) + "\n"
 
 
 if __name__ == "__main__":
     request = Request("https://github.com/users/Qee110/contributions", headers={"User-Agent": "Qee110-profile"})
     with urlopen(request, timeout=30) as response:
-        totals, period = calendar_counts(response.read().decode())
-    print(period, totals)
-    Path(sys.argv[1]).write_text(render(totals, period), encoding="utf-8")
+        days = calendar_counts(response.read().decode())
+    print(min(days), max(days), sum(days.values()))
+    Path(sys.argv[1]).write_text(render(days), encoding="utf-8")
