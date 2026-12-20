@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Qee110/Qee110/actions/workflows/profile.yml"><img width="100%" src="https://raw.githubusercontent.com/Qee110/Qee110/profile-art/syauqi.svg" alt="Daily public GitHub stats, active days, longest streak, weekly activity and weekday heatmap"></a>
+  <a href="https://github.com/Qee110/Qee110/actions/workflows/profile.yml"><img width="100%" src="https://raw.githubusercontent.com/Qee110/Qee110/profile-art/syauqi.svg" alt="Daily public activity, top languages by primary language of each public non-fork repository, weekly activity and weekday heatmap"></a>
 </p>
 
 <p align="center">
