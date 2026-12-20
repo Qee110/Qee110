@@ -1,8 +1,16 @@
 <p align="center">
-  <img src="./arcade.svg" width="100%" alt="Hi, I’m Syauqi (@Qee110). Web development and simulations. A sleeping pixel cat sits beneath a floating heart and falling blocks.">
+  <a href="https://qee110.github.io/Qee110/"><img src="./arcade.svg" width="100%" alt="Hi, I’m Syauqi. I build browser games and simulations. Play Moonshift, a 45-second rooftop arcade game."></a>
 </p>
 
-<p align="center">I build browser simulations that let you change one variable and see how the outcome shifts.</p>
+<p align="center">
+  <a href="https://qee110.github.io/Qee110/"><strong>Play Moonshift</strong></a> &nbsp;·&nbsp;
+  Catch stars and dodge blocks for 45 seconds. Tap a rooftop or use ← →.
+  &nbsp;·&nbsp; <a href="https://github.com/Qee110/Qee110/tree/main/docs">Game source</a>
+</p>
+
+### Interactive simulations
+
+What changes when a hospital loses a treatment slot, a friend joins a trip, or tuition matters more than location? Try each scenario in your browser.
 
 <p align="center">
   <a href="https://qee110.github.io/triage-simulation/"><img width="32%" src="./triage.svg" alt="Run Hospital Triage to adjust capacity and wait times"></a>
